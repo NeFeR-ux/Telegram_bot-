@@ -1,0 +1,19 @@
+
+# Файлы с токенами
+telegram_bot/config.py
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Логи
+*.log
